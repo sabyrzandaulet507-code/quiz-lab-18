@@ -1,1 +1,1 @@
-﻿MODE=FAST
+﻿MODE=SAFE
