@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CyberQuiz 18 — Киберқауіпсіздік тест платформасы</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">🛡️ CyberQuiz <span>18-нұсқа</span></div>
+            <p class="subtitle">Киберқауіпсіздік негіздері бойынша интерактивті тестілеу платформасы</p>
+        </header>
+
+        <main id="start-screen" class="card active">
+            <h2>Біліміңізді тексеріңіз!</h2>
+            <p>Тестте фишинг, құпиясөз қауіпсіздігі, желілік қорғаныс, шифрлау және Git қауіпсіздігі бойынша сұрақтар бар.</p>
+            <div class="controls">
+                <label for="difficulty-select">Күрделілік деңгейі:</label>
+                <select id="difficulty-select">
+                    <option value="all">Барлық деңгейлер</option>
+                    <option value="1">1 — Оңай</option>
+                    <option value="2">2 — Орташа</option>
+                    <option value="3">3 — Қиын</option>
+                </select>
+            </div>
+            <button id="start-btn" class="btn primary">Тестті бастау</button>
+        </main>
+
+        <main id="quiz-screen" class="card hidden">
+            <div class="quiz-header">
+                <span id="question-counter">Сұрақ 1 / 5</span>
+                <span id="difficulty-badge" class="badge">Оңай</span>
+                <span id="score-live">Ұпай: 0</span>
+            </div>
+            <div class="progress-bar">
+                <div id="progress-fill"></div>
+            </div>
+            <h3 id="question-text">Сұрақ мәтіні осында шығады...</h3>
+            <div id="options-container" class="options"></div>
+            <div id="feedback" class="feedback hidden"></div>
+            <button id="next-btn" class="btn primary hidden">Келесі сұрақ</button>
+        </main>
+
+        <main id="result-screen" class="card hidden">
+            <h2>Тест аяқталды!</h2>
+            <div class="result-circle">
+                <span id="final-score">0</span>
+                <small id="max-score">/ 0 ұпай</small>
+            </div>
+            <p id="result-message"></p>
+            <button id="restart-btn" class="btn primary">Қайта тапсыру</button>
+        </main>
+
+        <footer>
+            <p>Орындаған: Сабыр Жандаулет (П-24-64гб) • 18-нұсқа • Git & Web Lab</p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

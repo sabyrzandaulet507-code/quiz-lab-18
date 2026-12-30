@@ -1,0 +1,226 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+    color: #f8fafc;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 720px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+.logo {
+    font-size: 2rem;
+    font-weight: 800;
+    color: #38bdf8;
+}
+
+.logo span {
+    font-size: 0.9rem;
+    background: #0284c7;
+    color: #fff;
+    padding: 4px 10px;
+    border-radius: 20px;
+    vertical-align: middle;
+    margin-left: 8px;
+}
+
+.subtitle {
+    color: #94a3b8;
+    margin-top: 8px;
+    font-size: 0.95rem;
+}
+
+.card {
+    background: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 16px;
+    padding: 28px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.35);
+}
+
+.hidden {
+    display: none !important;
+}
+
+h2 {
+    color: #f1f5f9;
+    margin-bottom: 12px;
+}
+
+p {
+    color: #cbd5e1;
+    line-height: 1.5;
+}
+
+.controls {
+    margin: 20px 0;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+select {
+    background: #0f172a;
+    color: #f8fafc;
+    border: 1px solid #475569;
+    border-radius: 8px;
+    padding: 8px 14px;
+    font-size: 0.95rem;
+}
+
+.btn {
+    padding: 12px 24px;
+    border: none;
+    border-radius: 10px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.btn.primary {
+    background: #0ea5e9;
+    color: #0f172a;
+    width: 100%;
+    margin-top: 16px;
+}
+
+.btn.primary:hover {
+    background: #38bdf8;
+    transform: translateY(-1px);
+}
+
+.quiz-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+    font-size: 0.9rem;
+    color: #94a3b8;
+}
+
+.badge {
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-weight: 600;
+    font-size: 0.8rem;
+}
+
+.badge.easy { background: #166534; color: #bbf7d0; }
+.badge.medium { background: #92400e; color: #fde68a; }
+.badge.hard { background: #991b1b; color: #fecaca; }
+
+.progress-bar {
+    height: 8px;
+    background: #0f172a;
+    border-radius: 8px;
+    overflow: hidden;
+    margin-bottom: 20px;
+}
+
+#progress-fill {
+    height: 100%;
+    background: #38bdf8;
+    width: 0%;
+    transition: width 0.3s ease;
+}
+
+h3#question-text {
+    font-size: 1.25rem;
+    margin-bottom: 20px;
+    color: #f8fafc;
+}
+
+.options {
+    display: grid;
+    gap: 12px;
+}
+
+.option-btn {
+    background: #0f172a;
+    border: 1px solid #334155;
+    color: #e2e8f0;
+    padding: 14px 16px;
+    border-radius: 10px;
+    text-align: left;
+    font-size: 0.98rem;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.option-btn:hover:not(:disabled) {
+    border-color: #38bdf8;
+    background: #172554;
+}
+
+.option-btn.correct {
+    background: #14532d;
+    border-color: #22c55e;
+    color: #dcfce7;
+}
+
+.option-btn.wrong {
+    background: #7f1d1d;
+    border-color: #ef4444;
+    color: #fee2e2;
+}
+
+.feedback {
+    margin-top: 16px;
+    padding: 12px 16px;
+    border-radius: 8px;
+    font-size: 0.95rem;
+}
+
+.feedback.correct { background: rgba(34, 197, 94, 0.15); border-left: 4px solid #22c55e; color: #86efac; }
+.feedback.wrong { background: rgba(239, 68, 68, 0.15); border-left: 4px solid #ef4444; color: #fca5a5; }
+
+.result-circle {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 6px solid #38bdf8;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 20px auto;
+    background: #0f172a;
+}
+
+#final-score {
+    font-size: 2.6rem;
+    font-weight: 800;
+    color: #38bdf8;
+}
+
+#result-message {
+    text-align: center;
+    font-size: 1.05rem;
+    margin-bottom: 10px;
+}
+
+footer {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 0.85rem;
+    color: #64748b;
+}
